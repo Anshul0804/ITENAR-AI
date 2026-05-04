@@ -2,7 +2,7 @@
 import axios from "axios";
 
 const aiClient = axios.create({
-  baseURL: "https://generativelanguage.googleapis.com/v1beta",
+  baseURL: "https://generativelanguage.googleapis.com/v1",
   timeout: 30000,
 });
 
@@ -72,7 +72,7 @@ JSON FORMAT:
 `;
 
     const response = await aiClient.post(
-      `/models/gemini-1.5-flash-latest:generateContent?key=${process.env.GEMINI_API_KEY}`,
+  `/models/gemini-1.5-flash:generateContent?key=${process.env.GEMINI_API_KEY}`,
       {
         contents: [
           {
