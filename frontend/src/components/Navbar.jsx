@@ -66,7 +66,7 @@ const Navbar = () => {
                     letterSpacing: "-0.02em",
                   }}
                 >
-                  Itinera AI
+                  Itiner AI
                 </span>
                 <span
                   className="text-xs font-semibold uppercase tracking-widest"

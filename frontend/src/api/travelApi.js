@@ -1,9 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-
-    baseURL:"http://localhost:9000/api/travel",
-
+  baseURL: "https://itenar-ai.onrender.com/api/travel",
 });
 
 export const createPlan = (data) => API.post("/plan", data);
